@@ -1,0 +1,1 @@
+Raylab test on bael-template nuxt vuejs on Netlify
